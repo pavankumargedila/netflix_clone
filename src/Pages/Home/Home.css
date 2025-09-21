@@ -1,0 +1,52 @@
+.herobanner{
+    mask-image: linear-gradient(to right, transparent, black 75% );
+    width: 100%;
+    -webkit-mask-image:linear-gradient(to right, transparent, black 75% )
+
+}
+.hero{
+    position: relative;
+}
+.herotittle{
+    position: absolute;
+    bottom: 0;
+    padding-left: 6%;
+    padding-right: 6%;
+    width: 75%;
+}
+.herocard{
+    width: 400px;
+    margin-bottom: 20px;
+}
+.herotittle p {
+    font-size: 20px;
+}
+.herobtns{
+    display: flex;
+    gap:20px
+}
+
+.herobtns img{
+    width: 25px;
+}
+.herobtns .btn{
+    border:0;
+    outline:0;
+    padding: 8px 20px;
+    display: inline-flex;
+    gap:10px;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 600;
+    background: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.herobtns .btn-dark{
+    background-color: #ccc;  
+}
+
+.herobtns .btn:hover {
+    background-color: red;
+}
